@@ -1,0 +1,510 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap');
+
+/* =====================================
+   COLOR THEME
+===================================== */
+
+
+:root {
+  --forest: #183b63;
+  --forest-light: #285780;
+  --cream: #eaf2fa;
+  --white: #fafdff;
+  --sand: #8bb9df;
+  --caramel: #3979ad;
+  --text: #24364a;
+  --muted: #71869b;
+  --border: #d3e1ef;
+}
+
+
+/* =====================================
+   GENERAL
+===================================== */
+
+* {
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--cream);
+  color: var(--text);
+  font-family: 'DM Sans', Arial, sans-serif;
+  line-height: 1.7;
+}
+
+/* =====================================
+   HEADER
+===================================== */
+
+.header {
+  background: var(--forest);
+  color: var(--white);
+  text-align: center;
+  padding: 65px 20px 60px;
+}
+
+.eyebrow {
+  color: var(--sand);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 4px;
+  margin: 0 0 12px;
+}
+
+.header h1 {
+  font-family: 'Playfair Display', serif;
+  color: var(--white);
+  font-size: clamp(38px, 6vw, 58px);
+  margin: 0 0 12px;
+  line-height: 1.2;
+}
+
+.intro-name {
+  color: var(--white);
+  font-size: 17px;
+  margin: 8px 0 2px;
+}
+
+.school-info {
+  color: #d4d9d1;
+  font-size: 14px;
+  margin: 0;
+}
+
+/* =====================================
+   NAVIGATION
+===================================== */
+
+.topnav {
+  background: var(--sand);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  padding: 12px 15px;
+  gap: 5px;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  box-shadow: 0 3px 12px rgba(40, 61, 53, 0.08);
+}
+
+.topnav a {
+  color: #352f28;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 700;
+  padding: 9px 13px;
+  border-radius: 5px;
+  transition: background 0.2s, color 0.2s;
+}
+
+.topnav a:hover {
+  background: var(--forest);
+  color: var(--white);
+}
+
+/* =====================================
+   MAIN CONTENT
+===================================== */
+
+.content {
+  width: min(100% - 36px, 1000px);
+  margin: 35px auto 55px;
+}
+
+.card {
+  background: var(--white);
+  color: var(--text);
+  padding: 35px;
+  margin-bottom: 28px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  box-shadow: 0 5px 18px rgba(40, 61, 53, 0.045);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  scroll-margin-top: 90px;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 22px rgba(40, 61, 53, 0.10);
+}
+
+.section-label {
+  color: var(--caramel);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin: 0 0 8px;
+}
+
+.card h2 {
+  color: var(--forest);
+  font-family: 'Playfair Display', serif;
+  font-size: 30px;
+  margin: 0 0 5px;
+}
+
+.card h5 {
+  color: var(--muted);
+  font-size: 13px;
+  font-weight: 500;
+  margin: 0 0 22px;
+}
+
+.card > p:not(.section-label) {
+  color: var(--text);
+  font-size: 15px;
+  margin: 20px 0 0;
+}
+
+/* =====================================
+   PHOTOS AND VIDEOS
+===================================== */
+
+.photo-container {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 22px;
+}
+
+.photo-container img,
+.photo-container video {
+  width: 100%;
+  height: 260px;
+  display: block;
+  object-fit: cover;
+  border-radius: 8px;
+  background: #e8e2d6;
+  border: 2px solid var(--border);
+}
+
+/* =====================================
+   HOBBIES
+===================================== */
+
+.hobby-list {
+  padding-left: 23px;
+  margin: 12px 0 0;
+}
+
+.hobby-list li {
+  padding: 3px 0;
+}
+
+.hobby-list li::marker {
+  color: var(--caramel);
+}
+
+/* =====================================
+   MINESWEEPER
+===================================== */
+
+.game-container {
+  max-width: 540px;
+  margin: 28px auto 0;
+  padding: 24px;
+  background: #eee9dd;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+
+.game-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.game-kicker {
+  color: var(--caramel);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin: 0;
+}
+
+.game-heading h3 {
+  color: var(--forest);
+  font-family: 'Playfair Display', serif;
+  font-size: 25px;
+  margin: 0;
+}
+
+.difficulty {
+  background: #e2d4bf;
+  color: var(--forest);
+  font-size: 11px;
+  font-weight: 700;
+  padding: 6px 10px;
+  border-radius: 20px;
+  white-space: nowrap;
+}
+
+/* Game panel */
+
+.game-panel {
+  background: #d8d2c5;
+  border: 4px solid #b9b09f;
+  padding: 10px;
+  max-width: 390px;
+  margin: auto;
+  user-select: none;
+}
+
+.game-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #d8d2c5;
+  padding: 2px 2px 10px;
+}
+
+/* Counters */
+
+.counter-box {
+  background: var(--forest);
+  min-width: 65px;
+  padding: 5px 7px;
+  text-align: center;
+  border: 2px inset #52675b;
+}
+
+.counter-label {
+  display: block;
+  color: #d4d9d1;
+  font-size: 8px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.digital-counter {
+  display: block;
+  color: #f1b1a1;
+  font-family: monospace;
+  font-size: 23px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+/* Restart button */
+
+.reset-button {
+  width: 40px;
+  height: 40px;
+  border: 3px outset #e8c39e;
+  border-radius: 4px;
+  background: var(--sand);
+  color: var(--forest);
+  font-size: 23px;
+  cursor: pointer;
+  line-height: 1;
+}
+
+.reset-button:hover {
+  background: #e2b88e;
+}
+
+.reset-button:active {
+  border-style: inset;
+}
+
+/* Game board */
+
+.minesweeper-board {
+  display: grid;
+  grid-template-columns: repeat(9, minmax(0, 1fr));
+  width: 100%;
+  aspect-ratio: 1;
+  border: 3px inset #b9b09f;
+  background: #d8d2c5;
+}
+
+.tile {
+  min-width: 0;
+  min-height: 0;
+  padding: 0;
+  border: 3px outset var(--white);
+  border-radius: 0;
+  background: #e8e2d6;
+  color: var(--forest);
+  font-family: Arial, sans-serif;
+  font-size: clamp(12px, 3.5vw, 20px);
+  font-weight: 900;
+  line-height: 1;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.tile:active:not(.revealed) {
+  border-style: inset;
+}
+
+.tile:hover:not(.revealed) {
+  background: #d4cbb9;
+}
+
+.tile.revealed {
+  border: 1px solid #c8beac;
+  background: var(--cream);
+  cursor: default;
+}
+
+.tile.flagged {
+  color: #a64d3d;
+}
+
+.tile.mine {
+  background: #d9a19a;
+}
+
+.tile.exploded {
+  background: #bd665b;
+}
+
+.tile.wrong-flag {
+  background: #e4b0a7;
+}
+
+/* Number colors */
+
+.tile[data-number="1"] { color: #315b9b; }
+.tile[data-number="2"] { color: #477b4e; }
+.tile[data-number="3"] { color: #b34c43; }
+.tile[data-number="4"] { color: #544b83; }
+.tile[data-number="5"] { color: #8c493e; }
+.tile[data-number="6"] { color: #397d7a; }
+.tile[data-number="7"] { color: #283d35; }
+.tile[data-number="8"] { color: #788078; }
+
+/* Game messages */
+
+.game-message {
+  color: var(--forest);
+  text-align: center;
+  font-size: 12px;
+  font-weight: 700;
+  margin: 12px 0 2px;
+  min-height: 20px;
+}
+
+.game-instructions {
+  color: var(--muted);
+  font-size: 12px;
+  margin-top: 18px;
+  text-align: center;
+}
+
+.game-instructions p {
+  margin: 3px 0;
+}
+
+.game-instructions p:first-child {
+  color: var(--forest);
+  font-size: 13px;
+}
+
+/* =====================================
+   FOOTER
+===================================== */
+
+.footer {
+  background: var(--forest);
+  color: #e7e9e2;
+  text-align: center;
+  padding: 35px 20px;
+  font-size: 13px;
+}
+
+.footer p {
+  margin: 5px 0;
+}
+
+.footer-title {
+  color: var(--sand);
+  font-family: 'Playfair Display', serif;
+  font-size: 23px;
+  font-weight: 700;
+  margin-bottom: 12px !important;
+}
+
+/* =====================================
+   MOBILE RESPONSIVENESS
+===================================== */
+
+@media (max-width: 650px) {
+
+  .header {
+    padding: 48px 16px;
+  }
+
+  .topnav {
+    position: static;
+    gap: 3px;
+  }
+
+  .topnav a {
+    font-size: 12px;
+    padding: 8px 9px;
+  }
+
+  .content {
+    width: min(100% - 22px, 1000px);
+    margin-top: 20px;
+  }
+
+  .card {
+    padding: 22px 18px;
+    margin-bottom: 18px;
+  }
+
+  .card h2 {
+    font-size: 25px;
+  }
+
+  .photo-container {
+    gap: 9px;
+  }
+
+  .photo-container img,
+  .photo-container video {
+    height: 175px;
+  }
+
+  .game-container {
+    padding: 14px 8px;
+  }
+
+  .game-heading h3 {
+    font-size: 21px;
+  }
+
+  .difficulty {
+    font-size: 9px;
+    padding: 5px 7px;
+  }
+
+  .game-panel {
+    padding: 7px;
+  }
+}
+
+@media (max-width: 380px) {
+
+  .photo-container img,
+  .photo-container video {
+    height: 135px;
+  }
+
+  .card {
+    padding: 18px 14px;
+  }
+}
